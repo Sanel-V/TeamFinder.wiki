@@ -5,4 +5,5 @@ A web application (dynamic web page) where people can sign up and make a profile
 
 Publish your profile, and see other's profile.
 Search for people you need for your project, or find teams that need you for their project.
+
 Create and advertise open positions in your team.
